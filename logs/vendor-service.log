@@ -1,0 +1,787 @@
+2026-05-08T06:49:19.042+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Starting VendorContractManagementApplication using Java 21.0.2 with PID 19528 (C:\Users\2479797\Desktop\BuildSmartMicroservices\vendor-contract-management-master\target\classes started by 2479797 in C:\Users\2479797\Desktop\BuildSmartMicroservices)
+2026-05-08T06:49:19.079+05:30 DEBUG [vendor-service,,] 19528 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Running with Spring Boot v3.3.3, Spring v6.1.12
+2026-05-08T06:49:19.082+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-08T06:49:22.258+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-08T06:49:22.629+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 349 ms. Found 7 JPA repository interfaces.
+2026-05-08T06:49:23.331+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cb20046a-421a-3848-a077-e9d3ed868c8e
+2026-05-08T06:49:24.177+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-05-08T06:49:24.185+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-05-08T06:49:24.893+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-05-08T06:49:24.922+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-08T06:49:24.922+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-05-08T06:49:25.081+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-08T06:49:25.082+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5864 ms
+2026-05-08T06:49:25.684+05:30 DEBUG [vendor-service,,] 19528 --- [vendor-service] [main] c.b.v.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-08T06:49:25.978+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-08T06:49:26.135+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-08T06:49:26.237+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-08T06:49:26.641+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-08T06:49:26.691+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-08T06:49:26.884+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@531b1778
+2026-05-08T06:49:26.888+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-08T06:49:26.955+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08T06:49:26.956+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-05-08T06:49:28.668+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-08T06:49:28.858+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T06:49:30.036+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-08T06:49:30.231+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T06:49:30.358+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T06:49:30.393+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'iam-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T06:49:30.596+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-08T06:49:31.452+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T06:49:31.770+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'notification-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T06:49:32.030+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'siteops-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T06:49:32.337+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 7dcfb215-ab7d-4852-837b-6d20371e6e37
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-08T06:49:32.389+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-08T06:49:33.353+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-05-08T06:49:34.666+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-05-08T06:49:34.749+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-08T06:49:34.847+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-05-08T06:49:34.898+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-05-08T06:49:34.902+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T06:49:34.910+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-05-08T06:49:34.910+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-05-08T06:49:34.910+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-05-08T06:49:34.910+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-05-08T06:49:34.910+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-05-08T06:49:34.911+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-05-08T06:49:34.911+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-05-08T06:49:35.533+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-05-08T06:49:35.538+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-05-08T06:49:35.543+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-05-08T06:49:35.547+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1778203175546 with initial instances count: 4
+2026-05-08T06:49:35.560+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application VENDOR-SERVICE with eureka with status UP
+2026-05-08T06:49:35.561+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778203175561, current=UP, previous=STARTING]
+2026-05-08T06:49:35.564+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T06:49:35.602+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-05-08T06:49:35.604+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
+2026-05-08T06:49:35.621+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration status: 204
+2026-05-08T06:49:35.628+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Started VendorContractManagementApplication in 17.723 seconds (process running for 18.899)
+2026-05-08T06:51:24.635+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [http-nio-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-08T06:51:24.637+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-08T06:51:24.644+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-05-08T06:51:33.403+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [http-nio-8088-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 7985 ms
+2026-05-08T06:54:02.792+05:30  WARN [vendor-service,,] 19528 --- [vendor-service] [http-nio-8088-exec-5] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-05-08T06:54:34.920+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T06:59:34.932+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:04:34.939+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:09:34.951+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:14:34.956+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:15:54.718+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application VENDOR-SERVICE with eureka with status DOWN
+2026-05-08T07:15:54.721+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778204754721, current=DOWN, previous=UP]
+2026-05-08T07:15:54.723+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T07:15:54.754+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration status: 204
+2026-05-08T07:15:54.814+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T07:15:54.832+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-08T07:15:54.865+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-08T07:15:54.867+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-05-08T07:15:57.874+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-05-08T07:15:57.893+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - deregister  status: 200
+2026-05-08T07:15:57.894+05:30  INFO [vendor-service,,] 19528 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-05-08T07:16:40.637+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Starting VendorContractManagementApplication using Java 21.0.2 with PID 21772 (C:\Users\2479797\Desktop\BuildSmartMicroservices\vendor-contract-management-master\target\classes started by 2479797 in C:\Users\2479797\Desktop\BuildSmartMicroservices)
+2026-05-08T07:16:40.638+05:30 DEBUG [vendor-service,,] 21772 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Running with Spring Boot v3.3.3, Spring v6.1.12
+2026-05-08T07:16:40.641+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-08T07:16:43.473+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-08T07:16:43.711+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 228 ms. Found 7 JPA repository interfaces.
+2026-05-08T07:16:44.343+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cb20046a-421a-3848-a077-e9d3ed868c8e
+2026-05-08T07:16:45.083+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-05-08T07:16:45.089+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-05-08T07:16:45.772+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-05-08T07:16:45.799+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-08T07:16:45.799+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-05-08T07:16:45.923+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-08T07:16:45.923+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5143 ms
+2026-05-08T07:16:46.613+05:30 DEBUG [vendor-service,,] 21772 --- [vendor-service] [main] c.b.v.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-08T07:16:46.885+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-08T07:16:47.017+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-08T07:16:47.122+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-08T07:16:47.678+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-08T07:16:47.710+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-08T07:16:47.893+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@294a3f2a
+2026-05-08T07:16:47.897+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-08T07:16:47.985+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08T07:16:47.987+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-05-08T07:16:49.257+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-08T07:16:49.558+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T07:16:50.957+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-08T07:16:51.183+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:16:51.344+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:16:51.384+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'iam-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:16:51.619+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-08T07:16:52.624+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:16:52.942+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'notification-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:16:53.165+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'siteops-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:16:53.394+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b14e568e-ad68-4de7-82d4-55c3f398391c
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-08T07:16:53.440+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-08T07:16:54.262+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-05-08T07:16:55.508+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-05-08T07:16:55.573+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-08T07:16:55.686+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-05-08T07:16:55.717+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-05-08T07:16:55.722+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:16:55.736+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-05-08T07:16:55.737+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-05-08T07:16:55.737+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-05-08T07:16:55.737+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-05-08T07:16:55.738+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-05-08T07:16:55.738+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-05-08T07:16:55.738+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-05-08T07:16:56.255+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-05-08T07:16:56.257+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-05-08T07:16:56.259+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-05-08T07:16:56.263+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1778204816262 with initial instances count: 6
+2026-05-08T07:16:56.274+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application VENDOR-SERVICE with eureka with status UP
+2026-05-08T07:16:56.275+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778204816275, current=UP, previous=STARTING]
+2026-05-08T07:16:56.277+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T07:16:56.306+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-05-08T07:16:56.307+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
+2026-05-08T07:16:56.324+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration status: 204
+2026-05-08T07:16:56.330+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Started VendorContractManagementApplication in 16.571 seconds (process running for 17.543)
+2026-05-08T07:17:39.577+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-08T07:17:39.581+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-08T07:17:39.583+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-08T07:17:40.850+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-1] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-05-08T07:19:11.440+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-3] c.b.v.service.VendorOwnershipService     : PM transport error during ownership check for projectId=CHEBS26001: [401] during [GET] to [http://project-service/api/projects/CHEBS26001/tasks] [ProjectManagerClient#getProjectTasksTyped(String)]: []; degrading
+2026-05-08T07:19:26.692+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-4] c.b.v.service.impl.DocumentServiceImpl   : Approval request sent to PM for documentId=DOCBS002, approvalId=APRVN005
+2026-05-08T07:19:26.803+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-4] c.b.v.service.impl.DocumentServiceImpl   : PM approval created but document-submitted notification failed for documentId=DOCBS002: [500] during [POST] to [http://project-service/api/notifications/document-submitted?documentId=DOCBS002&contractId=CONBS001&taskId=VN001&documentName=GrantTrack%20-%20Public%20Grant%20Lifecycle%20%26%20Compliance%20Management%20System.pdf&documentType=CONTRACT&submittedBy=Rashmi] [ProjectManagerClient#notifyDocumentSubmitted(String,String,String,String,String,String)]: [{"errorCode":"ERR_INTERNAL","message":"An unexpected error occurred","details":"No static resource notifications/document-submitted.","timestamp":"2026-05-08T07:19:26.7813792"}]
+2026-05-08T07:19:26.866+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-4] c.b.v.s.i.VendorNotificationServiceImpl  : Notification created for vendorId=BSVM001, type=APPROVAL_SUBMITTED, title=null
+2026-05-08T07:21:35.855+05:30  WARN [vendor-service,,] 21772 --- [vendor-service] [http-nio-8088-exec-7] c.b.vendor.service.ApprovalSyncService   : syncOne failed for approvalId=APRVN005: [401] during [GET] to [http://project-service/api/approvals] [ProjectManagerClient#getAllApprovalsTyped(String)]: []
+2026-05-08T07:21:55.742+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:26:55.757+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:31:55.768+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:32:07.780+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application VENDOR-SERVICE with eureka with status DOWN
+2026-05-08T07:32:07.780+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778205727780, current=DOWN, previous=UP]
+2026-05-08T07:32:07.781+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T07:32:07.802+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration status: 204
+2026-05-08T07:32:07.851+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T07:32:07.859+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-08T07:32:07.885+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-08T07:32:07.887+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-05-08T07:32:10.897+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-05-08T07:32:10.916+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - deregister  status: 200
+2026-05-08T07:32:10.917+05:30  INFO [vendor-service,,] 21772 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-05-08T07:32:46.126+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Starting VendorContractManagementApplication using Java 21.0.2 with PID 8780 (C:\Users\2479797\Desktop\BuildSmartMicroservices\vendor-contract-management-master\target\classes started by 2479797 in C:\Users\2479797\Desktop\BuildSmartMicroservices)
+2026-05-08T07:32:46.130+05:30 DEBUG [vendor-service,,] 8780 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Running with Spring Boot v3.3.3, Spring v6.1.12
+2026-05-08T07:32:46.132+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-08T07:32:48.589+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-08T07:32:48.800+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 201 ms. Found 7 JPA repository interfaces.
+2026-05-08T07:32:49.435+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cb20046a-421a-3848-a077-e9d3ed868c8e
+2026-05-08T07:32:50.152+05:30  WARN [vendor-service,,] 8780 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-05-08T07:32:50.160+05:30  WARN [vendor-service,,] 8780 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-05-08T07:32:50.775+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-05-08T07:32:50.807+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-08T07:32:50.808+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-05-08T07:32:50.981+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-08T07:32:50.983+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4744 ms
+2026-05-08T07:32:51.605+05:30 DEBUG [vendor-service,,] 8780 --- [vendor-service] [main] c.b.v.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-08T07:32:52.020+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-08T07:32:52.233+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-08T07:32:52.334+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-08T07:32:52.877+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-08T07:32:52.908+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-08T07:32:53.067+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@294a3f2a
+2026-05-08T07:32:53.069+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-08T07:32:53.140+05:30  WARN [vendor-service,,] 8780 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08T07:32:53.141+05:30  WARN [vendor-service,,] 8780 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-05-08T07:32:54.347+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-08T07:32:54.610+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T07:32:55.931+05:30  WARN [vendor-service,,] 8780 --- [vendor-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-08T07:32:56.123+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:32:56.240+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:32:56.275+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'iam-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:32:56.495+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-08T07:32:57.277+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:32:57.536+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'notification-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:32:57.734+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'siteops-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T07:32:57.985+05:30  WARN [vendor-service,,] 8780 --- [vendor-service] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: edb9ef12-9268-40cb-87a2-01ec0ecce260
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-08T07:32:58.050+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-08T07:32:58.912+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-05-08T07:33:00.108+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-05-08T07:33:00.193+05:30  WARN [vendor-service,,] 8780 --- [vendor-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-08T07:33:00.303+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-05-08T07:33:00.340+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-05-08T07:33:00.346+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:33:00.354+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-05-08T07:33:00.355+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-05-08T07:33:00.355+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-05-08T07:33:00.355+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-05-08T07:33:00.355+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-05-08T07:33:00.355+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-05-08T07:33:00.355+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-05-08T07:33:00.754+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-05-08T07:33:00.759+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-05-08T07:33:00.761+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-05-08T07:33:00.763+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1778205780763 with initial instances count: 6
+2026-05-08T07:33:00.773+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application VENDOR-SERVICE with eureka with status UP
+2026-05-08T07:33:00.773+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778205780773, current=UP, previous=STARTING]
+2026-05-08T07:33:00.773+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T07:33:00.802+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-05-08T07:33:00.802+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
+2026-05-08T07:33:00.817+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration status: 204
+2026-05-08T07:33:00.829+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Started VendorContractManagementApplication in 15.545 seconds (process running for 16.366)
+2026-05-08T07:34:50.832+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [http-nio-8088-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-08T07:34:50.832+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [http-nio-8088-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-08T07:34:50.849+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [http-nio-8088-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 17 ms
+2026-05-08T07:34:53.182+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [http-nio-8088-exec-3] c.b.v.s.impl.AssignedTaskServiceImpl     : Task sync for vendor BSVM001: 1 new, 1 already existed
+2026-05-08T07:35:54.648+05:30 ERROR [vendor-service,,] 8780 --- [vendor-service] [http-nio-8088-exec-4] c.b.v.exception.GlobalExceptionHandler   : Unhandled exception [HttpMessageNotReadableException]: JSON parse error: Unexpected character ('}' (code 125)): was expecting double-quote to start field name
+
+org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('}' (code 125)): was expecting double-quote to start field name
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:406) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.read(AbstractJackson2HttpMessageConverter.java:354) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodArgumentResolver.readWithMessageConverters(AbstractMessageConverterMethodArgumentResolver.java:184) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.readWithMessageConverters(RequestResponseBodyMethodProcessor.java:161) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:135) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:178) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.28.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.28.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at com.buildsmart.vendor.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:55) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.3.3.jar:6.3.3]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195) ~[spring-webmvc-6.1.12.jar:6.1.12]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230) ~[spring-security-config-6.3.3.jar:6.3.3]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:113) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.12.jar:6.1.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:904) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.28.jar:10.1.28]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: com.fasterxml.jackson.core.JsonParseException: Unexpected character ('}' (code 125)): was expecting double-quote to start field name
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 4, column: 1]
+	at com.fasterxml.jackson.core.JsonParser._constructReadException(JsonParser.java:2648) ~[jackson-core-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportUnexpectedChar(ParserMinimalBase.java:685) ~[jackson-core-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._handleOddName(UTF8StreamJsonParser.java:2103) ~[jackson-core-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._parseName(UTF8StreamJsonParser.java:1753) ~[jackson-core-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser.nextFieldName(UTF8StreamJsonParser.java:1040) ~[jackson-core-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.databind.deser.std.MapDeserializer._readAndBindStringKeyMap(MapDeserializer.java:608) ~[jackson-databind-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.databind.deser.std.MapDeserializer.deserialize(MapDeserializer.java:449) ~[jackson-databind-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.databind.deser.std.MapDeserializer.deserialize(MapDeserializer.java:32) ~[jackson-databind-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342) ~[jackson-databind-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.databind.ObjectReader._bindAndClose(ObjectReader.java:2125) ~[jackson-databind-2.17.2.jar:2.17.2]
+	at com.fasterxml.jackson.databind.ObjectReader.readValue(ObjectReader.java:1501) ~[jackson-databind-2.17.2.jar:2.17.2]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:395) ~[spring-web-6.1.12.jar:6.1.12]
+	... 133 common frames omitted
+
+2026-05-08T07:36:06.928+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [http-nio-8088-exec-1] c.b.v.s.impl.AssignedTaskServiceImpl     : PM submission accepted for vendor task TSKVN002 (pmTaskId=VN002)
+2026-05-08T07:38:00.365+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T07:38:10.199+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application VENDOR-SERVICE with eureka with status DOWN
+2026-05-08T07:38:10.199+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778206090199, current=DOWN, previous=UP]
+2026-05-08T07:38:10.199+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T07:38:10.215+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration status: 204
+2026-05-08T07:38:10.246+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T07:38:10.246+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-08T07:38:10.266+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-08T07:38:10.266+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-05-08T07:38:13.277+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-05-08T07:38:13.296+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - deregister  status: 200
+2026-05-08T07:38:13.296+05:30  INFO [vendor-service,,] 8780 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-05-08T14:18:07.044+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Starting VendorContractManagementApplication using Java 21.0.2 with PID 12388 (C:\Users\2479797\Desktop\BuildSmartMicroservices\vendor-contract-management-master\target\classes started by 2479797 in C:\Users\2479797\Desktop\BuildSmartMicroservices)
+2026-05-08T14:18:07.048+05:30 DEBUG [vendor-service,,] 12388 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Running with Spring Boot v3.3.3, Spring v6.1.12
+2026-05-08T14:18:07.050+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-08T14:18:08.942+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-08T14:18:09.150+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 196 ms. Found 7 JPA repository interfaces.
+2026-05-08T14:18:09.653+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cb20046a-421a-3848-a077-e9d3ed868c8e
+2026-05-08T14:18:10.277+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-05-08T14:18:10.284+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-05-08T14:18:10.845+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-05-08T14:18:10.872+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-08T14:18:10.872+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-05-08T14:18:10.990+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-08T14:18:10.990+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3843 ms
+2026-05-08T14:18:11.495+05:30 DEBUG [vendor-service,,] 12388 --- [vendor-service] [main] c.b.v.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-08T14:18:11.721+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-08T14:18:11.806+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-08T14:18:11.845+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-08T14:18:12.161+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-08T14:18:12.181+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-08T14:18:12.296+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6bec566e
+2026-05-08T14:18:12.297+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-08T14:18:12.335+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08T14:18:12.336+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-05-08T14:18:13.211+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-08T14:18:13.367+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T14:18:14.369+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-08T14:18:14.538+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T14:18:14.667+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T14:18:14.695+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'iam-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T14:18:14.868+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-08T14:18:15.541+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'project-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T14:18:15.800+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'notification-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T14:18:16.012+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'siteops-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-08T14:18:16.263+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 7a067a7f-21d9-43a4-9679-37fea2c4919f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-08T14:18:16.300+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-08T14:18:17.144+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-05-08T14:18:18.262+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-05-08T14:18:18.310+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-08T14:18:18.380+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-05-08T14:18:18.411+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-05-08T14:18:18.414+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:18:18.421+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-05-08T14:18:18.421+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-05-08T14:18:18.422+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-05-08T14:18:18.422+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-05-08T14:18:18.422+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-05-08T14:18:18.422+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-05-08T14:18:18.422+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-05-08T14:18:18.848+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-05-08T14:18:18.849+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-05-08T14:18:18.853+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-05-08T14:18:18.854+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1778230098854 with initial instances count: 8
+2026-05-08T14:18:18.862+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application VENDOR-SERVICE with eureka with status UP
+2026-05-08T14:18:18.864+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778230098863, current=UP, previous=STARTING]
+2026-05-08T14:18:18.865+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T14:18:18.889+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-05-08T14:18:18.889+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8088
+2026-05-08T14:18:18.908+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [main] .b.v.VendorContractManagementApplication : Started VendorContractManagementApplication in 12.513 seconds (process running for 13.269)
+2026-05-08T14:18:18.910+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration status: 204
+2026-05-08T14:18:42.861+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [http-nio-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-08T14:18:42.861+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-08T14:18:42.872+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 9 ms
+2026-05-08T14:18:43.845+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [http-nio-8088-exec-3] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-05-08T14:23:18.426+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:28:18.434+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:33:18.440+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:38:18.447+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:43:18.452+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:48:18.457+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:53:18.467+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T14:59:10.620+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m27s856ms867µs700ns).
+2026-05-08T14:59:16.331+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-05-08T15:04:02.328+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application VENDOR-SERVICE with eureka with status DOWN
+2026-05-08T15:04:02.329+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1778232842329, current=DOWN, previous=UP]
+2026-05-08T15:04:02.329+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088: registering service...
+2026-05-08T15:04:02.505+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/} exception=I/O error on POST request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:915)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:895)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:672)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.lambda$connectSocket$0(PlainConnectionSocketFactory.java:91)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.connectSocket(PlainConnectionSocketFactory.java:90)
+	at org.apache.hc.client5.http.socket.ConnectionSocketFactory.connectSocket(ConnectionSocketFactory.java:123)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:189)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:450)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:162)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:172)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:142)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:152)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:116)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:170)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:70)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:112)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:170)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:889)
+	... 21 more
+
+2026-05-08T15:04:02.507+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-08T15:04:02.533+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on POST request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:915)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:895)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:672)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.lambda$connectSocket$0(PlainConnectionSocketFactory.java:91)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.connectSocket(PlainConnectionSocketFactory.java:90)
+	at org.apache.hc.client5.http.socket.ConnectionSocketFactory.connectSocket(ConnectionSocketFactory.java:123)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:189)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:450)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:162)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:172)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:142)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:152)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:116)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:170)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:70)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:112)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:170)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:889)
+	... 22 more
+
+2026-05-08T15:04:02.533+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-08T15:04:02.533+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - registration failed Cannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.3.jar:2.0.3]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-08T15:04:02.573+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.discovery.InstanceInfoReplicator     : There was a problem with the instance info replicator
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.3.jar:2.0.3]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-08T15:04:02.573+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08T15:04:02.623+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-08T15:04:02.663+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-08T15:04:02.702+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-05-08T15:04:05.705+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-05-08T15:04:05.875+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on DELETE request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE/vendor-service:8088": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE/vendor-service:8088": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:915)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:895)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:672)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.cancel(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:587)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:559)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1202)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:520)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1195)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1195)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1156)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1102)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:145)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:114)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.lambda$connectSocket$0(PlainConnectionSocketFactory.java:91)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.connectSocket(PlainConnectionSocketFactory.java:90)
+	at org.apache.hc.client5.http.socket.ConnectionSocketFactory.connectSocket(ConnectionSocketFactory.java:123)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:189)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:450)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:162)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:172)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:142)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:152)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:116)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:170)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:70)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:112)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:170)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:889)
+	... 38 more
+
+2026-05-08T15:04:05.876+05:30  WARN [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/VENDOR-SERVICE/vendor-service:8088": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-08T15:04:05.876+05:30 ERROR [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_VENDOR-SERVICE/vendor-service:8088 - de-registration failedCannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900) ~[eureka-client-2.0.3.jar:2.0.3]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389) ~[spring-cloud-context-4.1.4.jar:4.1.4]
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136) ~[spring-cloud-context-4.1.4.jar:4.1.4]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:587) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:559) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1202) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:520) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1195) ~[spring-beans-6.1.12.jar:6.1.12]
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1195) ~[spring-context-6.1.12.jar:6.1.12]
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1156) ~[spring-context-6.1.12.jar:6.1.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174) ~[spring-boot-3.3.3.jar:3.3.3]
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1102) ~[spring-context-6.1.12.jar:6.1.12]
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:145) ~[spring-boot-3.3.3.jar:3.3.3]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:114) ~[spring-boot-3.3.3.jar:3.3.3]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-08T15:04:05.895+05:30  INFO [vendor-service,,] 12388 --- [vendor-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
